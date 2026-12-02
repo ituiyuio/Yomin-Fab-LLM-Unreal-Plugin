@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/YominUnreal%20Plugins-UMG%20%C2%B7%20Material%20%C2%B7%20StateTree%20%C2%B7%20MetaSound-0d6efd?style=for-the-badge&logo=unrealengine&logoColor=white" alt="YominUnreal Plugins — UMG · Material · StateTree · MetaSound"/>
+  <img src="https://img.shields.io/badge/YominUnreal%20Plugins-UMG%20%C2%B7%20Material%20%C2%B7%20StateTree%20%C2%B7%20MetaSound%20%C2%B7%20Niagara-0d6efd?style=for-the-badge&logo=unrealengine&logoColor=white" alt="YominUnreal Plugins — UMG · Material · StateTree · MetaSound · Niagara"/>
 </p>
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
@@ -16,7 +16,7 @@
 [![Available on Fab](https://img.shields.io/badge/Available%20on-Epic%20Fab-8a3ffc.svg)](https://www.fab.com/listings/d84f1501-b45a-49c2-8069-40132482d0fd)
 [![Docs](https://img.shields.io/badge/Docs-VitePress-success.svg)](https://ituiyuio.github.io/Yomin-Fab-LLM-Unreal-Plugin/)
 
-YominUnreal is a suite of four **DSL-driven** Unreal Engine 5 editor plugins. Each one reads a focused JSON dialect and compiles it into a real engine asset — **UMG Widget, Material, StateTree, or MetaSound** — so you (or your LLM copilot) can author complex UE5 content from text instead of clicking through graph editors.
+YominUnreal is a suite of five **DSL-driven** Unreal Engine 5 editor plugins. Each one reads a focused JSON dialect and compiles it into a real engine asset — **UMG Widget, Material, StateTree, MetaSound, or Niagara System** — so you (or your LLM copilot) can author complex UE5 content from text instead of clicking through graph editors.
 
 Built for **AI-assisted workflows** and **rapid iteration**. Compose, don't subclass. Round-trip from graph editor back to JSON anytime.
 
@@ -24,19 +24,20 @@ Built for **AI-assisted workflows** and **rapid iteration**. Compose, don't subc
 
 ## 🎮 Get It On Fab
 
-Three plugins are published on **Epic Fab** — the official Unreal Engine marketplace.
+**Epic Fab** — the official Unreal Engine marketplace. Three listings are live, more are in submission.
 
 | Plugin | Fab Listing |
 |--------|-------------|
 | **LLM Dynamic UI** | [View on Fab →](https://www.fab.com/listings/d84f1501-b45a-49c2-8069-40132482d0fd) |
 | **LLM Material**   | [View on Fab →](https://www.fab.com/listings/109df9bd-955a-420a-ae17-d23e5040f81c) |
 | **LLM StateTree**  | [View on Fab →](https://www.fab.com/listings/0e19efd3-6898-4d0f-b7de-5e9fb9a32951) |
+| **LLM VFX**        | _Fab listing pending — submission in progress_ |
 
 *LLM MetaSound is currently distributed through this repository only — Fab listing coming soon.*
 
 ---
 
-## The Four Plugins
+## The Five Plugins
 
 | | Plugin | What It Makes | Highlights | Engine |
 |---|--------|---------------|------------|--------|
@@ -44,9 +45,10 @@ Three plugins are published on **Epic Fab** — the official Unreal Engine marke
 | 🎭 | **LLM Material**   | Material assets | Expression graph, UE5 **Substrate**, inline `.ush` HLSL | 5.5 – 5.8 |
 | 🌲 | **LLM StateTree**  | StateTree AI assets | Tasks, conditions, Utility-AI considerations, parameter binding | 5.5 – 5.8 |
 | 🔊 | **LLM MetaSound**  | `UMetaSoundSource` / `UMetaSoundPatch` | Generators, filters, envelopes, mixers, bus IO | **5.7 – 5.8** |
+| 🎆 | **LLM VFX**        | `UNiagaraSystem` assets | JSON → Niagara, 3-stage preflight with auto-fix, compile-and-save gate, doctor health check, read-only runtime probe | 5.5 – 5.8 |
 
 Every plugin ships with:
-- A **documented DSL** (`.llmui` / `.llmmat` / `.llmstate` / `.llmmetasound`)
+- A **documented DSL** (`.llmui` / `.llmmat` / `.llmstate` / `.llmmetasound` / `.llmvfx`)
 - A **JSON ↔ asset round-trip** in the editor panel
 - A **schema file** for LLM tool-use and validation
 
@@ -76,7 +78,7 @@ and a reproducible castle-in-a-valley sample generator. Engine 5.5 – 5.8.
 
 ## 🤖 AI Agent Skills
 
-Seven **AI agent skills** live under the [`skills/`](./skills/) directory — drop-in instructions that LLM-powered coding assistants (Claude Code, Cursor, Codex, OpenCode, etc.) can load to author assets or drive the editor. Point your agent at the right `SKILL.md` and it knows the full DSL schema, supported nodes, and authoring patterns — no editor scraping required.
+Eight **AI agent skills** live under the [`skills/`](./skills/) directory — drop-in instructions that LLM-powered coding assistants (Claude Code, Cursor, Codex, OpenCode, etc.) can load to author assets or drive the editor. Point your agent at the right `SKILL.md` and it knows the full DSL schema, supported nodes, and authoring patterns — no editor scraping required.
 
 ### 🎨 Asset Authoring Skills (write JSON → editor compiles to asset)
 
@@ -86,6 +88,7 @@ Seven **AI agent skills** live under the [`skills/`](./skills/) directory — dr
 | 🎭 LLM Material    | [`skills/llm-material/SKILL.md`](./skills/llm-material/SKILL.md) |
 | 🌲 LLM StateTree   | [`skills/llm-statetree/SKILL.md`](./skills/llm-statetree/SKILL.md) |
 | 🔊 LLM MetaSound   | [`skills/llm-metasound/SKILL.md`](./skills/llm-metasound/SKILL.md) |
+| 🎆 LLM VFX         | [`skills/llm-vfx/SKILL.md`](./skills/llm-vfx/SKILL.md) |
 
 ### 🛠️ Editor Control Skills (drive a running UE editor from the CLI)
 
@@ -124,7 +127,7 @@ A `.llmui` login panel → a real UMG Widget Blueprint:
 }
 ```
 
-One click in the editor panel — and the Widget Blueprint is on disk. The other three plugins work exactly the same way.
+One click in the editor panel — and the Widget Blueprint is on disk. The other four plugins work exactly the same way.
 
 ---
 
@@ -140,8 +143,8 @@ Full guides, schema references and example projects:
 | [Get Started →](./docs/llm-dynamic-ui/getting-started.md) | [Get Started →](./docs/llm-material/getting-started.md) |
 | 🌲 **LLM StateTree**<br>AI behavior from JSON | 🔊 **LLM MetaSound**<br>Audio graphs from JSON |
 | [Get Started →](./docs/llm-statetree/getting-started.md) | [Get Started →](./docs/llm-metasound/getting-started.md) |
-| 🧱 **LLM White Box**<br>BSP level whiteboxing for agents | |
-| [Overview →](./docs/llm-white-box/index.md) | |
+| 🧱 **LLM White Box**<br>BSP level whiteboxing for agents | 🎆 **LLM VFX**<br>Niagara Systems from JSON |
+| [Overview →](./docs/llm-white-box/index.md) | [Overview →](./docs/llm-vfx/index.md) |
 | 🤖 **AI Agent Skills**<br>How to load skills into Claude Code / OpenCode / Cursor / Codex | |
 | [Skills Guide →](./docs/skills/index.md) | |
 

@@ -122,6 +122,14 @@ const zhPluginSidebars: Record<string, SidebarItem[]> = {
       ]
     }
   ],
+  '/llm-vfx/': [
+    {
+      text: 'LLM VFX',
+      items: [
+        { text: 'Overview', link: '/llm-vfx/' }
+      ]
+    }
+  ],
   '/llm-easy-shell/': [
     {
       text: 'LLM Easy Shell',
@@ -158,6 +166,7 @@ const zhPluginSidebars: Record<string, SidebarItem[]> = {
         { text: 'LLM Material', link: '/skills/llm-material' },
         { text: 'LLM StateTree', link: '/skills/llm-statetree' },
         { text: 'LLM MetaSound', link: '/skills/llm-metasound' },
+        { text: 'LLM VFX', link: '/skills/llm-vfx' },
         { text: 'LLM Easy Shell', link: '/skills/llm-easy-shell' },
         { text: 'LLM Easy Shell Lite', link: '/skills/llm-easy-shell-lite' },
         { text: 'LLM White Box', link: '/skills/llm-white-box' }
@@ -220,6 +229,14 @@ const enPluginSidebars: Record<string, SidebarItem[]> = {
       ]
     }
   ],
+  '/en/llm-vfx/': [
+    {
+      text: 'LLM VFX',
+      items: [
+        { text: 'Overview', link: '/en/llm-vfx/' }
+      ]
+    }
+  ],
   '/en/llm-easy-shell/': [
     {
       text: 'LLM Easy Shell',
@@ -256,6 +273,7 @@ const enPluginSidebars: Record<string, SidebarItem[]> = {
         { text: 'LLM Material', link: '/en/skills/llm-material' },
         { text: 'LLM StateTree', link: '/en/skills/llm-statetree' },
         { text: 'LLM MetaSound', link: '/en/skills/llm-metasound' },
+        { text: 'LLM VFX', link: '/en/skills/llm-vfx' },
         { text: 'LLM Easy Shell', link: '/en/skills/llm-easy-shell' },
         { text: 'LLM Easy Shell Lite', link: '/en/skills/llm-easy-shell-lite' },
         { text: 'LLM White Box', link: '/en/skills/llm-white-box' }
@@ -270,6 +288,7 @@ const zhNav = [
   { text: 'LLM Material', link: '/llm-material/' },
   { text: 'LLM StateTree', link: '/llm-statetree/' },
   { text: 'LLM MetaSound', link: '/llm-metasound/' },
+  { text: 'LLM VFX', link: '/llm-vfx/' },
   { text: 'LLM Easy Shell', link: '/llm-easy-shell/' },
   { text: 'LLM White Box', link: '/llm-white-box/' },
   { text: 'AI Agent Skills', link: '/skills/' },
@@ -286,6 +305,7 @@ const enNav = [
   { text: 'LLM Material', link: '/en/llm-material/' },
   { text: 'LLM StateTree', link: '/en/llm-statetree/' },
   { text: 'LLM MetaSound', link: '/en/llm-metasound/' },
+  { text: 'LLM VFX', link: '/en/llm-vfx/' },
   { text: 'LLM Easy Shell', link: '/en/llm-easy-shell/' },
   { text: 'LLM White Box', link: '/en/llm-white-box/' },
   { text: 'AI Agent Skills', link: '/en/skills/' },
@@ -302,7 +322,7 @@ function newsSidebar(prefix: '/news/' | '/en/news/', entries: NewsEntryMeta[]) {
           { text: 'All updates', link: prefix },
           ...entries.map((entry) => ({
             text: entry.title,
-            link: `${prefix}${entry.slug}/`
+            link: `${prefix}${entry.slug}`
           }))
         ]
       }

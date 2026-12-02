@@ -43,6 +43,12 @@ features:
     details: JSON 驱动的 MetaSound 音频资产生成器。从 JSON 生成 UMetaSoundSource 与 UMetaSoundPatch 资产,节点自动连接。
     link: /llm-metasound/
     linkText: 了解
+
+  - icon: 🎆
+    title: LLM VFX
+    details: JSON 驱动的 Niagara System 生成器。从 .llmvfx 定义生成 UNiagaraSystem 资产,三段式 preflight 带自动修复,编译保存闸门拒绝落盘失同步的资产。
+    link: /llm-vfx/
+    linkText: 了解
 ---
 
 <section class="shell-section">

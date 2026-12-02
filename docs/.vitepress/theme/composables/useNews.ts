@@ -87,7 +87,7 @@ function readEntry(mod: NewsModule, modPath: string): NewsEntry | null {
     emoji: fm.emoji,
     slug: fm.slug ?? '',
     locale,
-    url: fm.slug ? `${urlPrefix}${fm.slug}/` : ''
+    url: fm.slug ? `${urlPrefix}${fm.slug}` : ''
   }
 }
 

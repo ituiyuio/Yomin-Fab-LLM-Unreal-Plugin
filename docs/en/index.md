@@ -43,6 +43,12 @@ features:
     details: JSON-driven MetaSound Audio Asset Generator. Generate UMetaSoundSource and UMetaSoundPatch assets from JSON with auto-connected nodes.
     link: /en/llm-metasound/
     linkText: Explore
+
+  - icon: 🎆
+    title: LLM VFX
+    details: JSON-driven Niagara System Generator. Build UNiagaraSystem assets from .llmvfx definitions, with a 3-stage preflight, auto-fix, and a compile-and-save gate that refuses to persist a desynchronized asset.
+    link: /en/llm-vfx/
+    linkText: Explore
 ---
 
 <section class="shell-section">

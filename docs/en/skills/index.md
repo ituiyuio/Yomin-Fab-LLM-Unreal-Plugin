@@ -4,11 +4,11 @@ outline: [2, 3]
 
 # AI Agent Skills
 
-Each YominUnreal plugin ships with a dedicated **AI agent skill** — a `SKILL.md` file that teaches any LLM-powered coding assistant the full DSL of that plugin. Point your agent at the right skill and it can author `.llmui` / `.llmmat` / `.llmstate` / `.llmmetasound` files, or drive the running UE editor through the LLMEasyShell CLI, without ever opening the graph editor.
+Each YominUnreal plugin ships with a dedicated **AI agent skill** — a `SKILL.md` file that teaches any LLM-powered coding assistant the full DSL of that plugin. Point your agent at the right skill and it can author `.llmui` / `.llmmat` / `.llmstate` / `.llmmetasound` / `.llmvfx` files, or drive the running UE editor through the LLMEasyShell CLI, without ever opening the graph editor.
 
 ---
 
-## The Seven Skills
+## The Eight Skills
 
 ### 🎨 Asset Authoring Skills (DSL Generation)
 
@@ -20,6 +20,7 @@ These skills teach the agent how to **write JSON files** for a specific asset ty
 | 🎭 | **llm-material**     | Material assets from `.llmmat`         | [`skills/llm-material/SKILL.md`](https://github.com/ituiyuio/Yomin-Fab-LLM-Unreal-Plugin/blob/main/skills/llm-material/SKILL.md) |
 | 🌲 | **llm-statetree**    | StateTree AI from `.llmstate`           | [`skills/llm-statetree/SKILL.md`](https://github.com/ituiyuio/Yomin-Fab-LLM-Unreal-Plugin/blob/main/skills/llm-statetree/SKILL.md) |
 | 🔊 | **llm-metasound**    | MetaSound audio from `.llmmetasound`    | [`skills/llm-metasound/SKILL.md`](https://github.com/ituiyuio/Yomin-Fab-LLM-Unreal-Plugin/blob/main/skills/llm-metasound/SKILL.md) |
+| 🎆 | **llm-vfx**          | Niagara Systems from `.llmvfx`          | [`skills/llm-vfx/SKILL.md`](https://github.com/ituiyuio/Yomin-Fab-LLM-Unreal-Plugin/blob/main/skills/llm-vfx/SKILL.md) |
 
 ### 🛠️ Editor Control Skills (Runtime Operation)
 
@@ -63,6 +64,8 @@ The short version:
         │   └── SKILL.md
         ├── llm-metasound/
         │   └── SKILL.md
+        ├── llm-vfx/
+        │   └── SKILL.md
         ├── llm-easy-shell/
         │   └── SKILL.md
         ├── llm-easy-shell-lite/
@@ -83,6 +86,7 @@ Once installed, see the per-skill pages for triggers, examples, and the exact co
 - [LLM Material →](./llm-material)
 - [LLM StateTree →](./llm-statetree)
 - [LLM MetaSound →](./llm-metasound)
+- [LLM VFX →](./llm-vfx)
 - [LLM Easy Shell →](./llm-easy-shell)
 - [LLM Easy Shell Lite →](./llm-easy-shell-lite)
 - [LLM White Box →](./llm-white-box)
