@@ -19,8 +19,8 @@ python tools/cover/editor.py                       # live editor (the PS replace
 primary headlines, it does not add to them:
 
 ```
-python tools/cover/generate.py                            # 27 primary PNGs
-python tools/cover/generate.py --alt all --variant fab    # 17 alt-gallery PNGs
+python tools/cover/generate.py                            # 30 primary PNGs
+python tools/cover/generate.py --alt all --variant fab    # 19 alt-gallery PNGs
 ```
 
 ## Source material
@@ -39,6 +39,7 @@ raw/
 ├── llmmaterial/      # the material captures
 ├── llmmetasound/     # the audio captures
 ├── llmstatetree/     # the AI captures
+├── llmvfx/           # the Niagara VFX captures
 ├── llmeasyshells/    # the shell captures
 ├── llmwhitebox/      # the level whitebox captures
 └── reference/        # 99.png, 999.png, the .psd — the Photoshop originals
@@ -46,11 +47,11 @@ raw/
 
 ## Scope
 
-Covers exist for every product in the suite: the four asset plugins
-(llm-dynamic-ui, llm-material, llm-statetree, llm-metasound), the two
-editor-control shells (llm-easy-shell, llm-easy-shell-lite), the level
-whitebox tool (llm-white-box) and the publisher card
-(yominunreal-plugins).
+Covers exist for every product in the suite: the five asset plugins
+(llm-dynamic-ui, llm-material, llm-statetree, llm-metasound, llm-vfx —
+the Niagara VFX one), the two editor-control shells (llm-easy-shell,
+llm-easy-shell-lite), the level whitebox tool (llm-white-box) and the
+publisher card (yominunreal-plugins).
 
 `llm-easy-shell-lite` is a **plate card**: it has no screenshot yet, so
 `source` is empty and the frame is a flat plate (see "The suite card").
@@ -253,6 +254,7 @@ docs/public/covers/
 ├── llm-material/
 ├── llm-metasound/
 ├── llm-statetree/
+├── llm-vfx/                 # fab.png  hero.png  og.png  gui-fab.png  niagara-fab.png
 ├── llm-white-box/        # fab.png  hero.png  og.png  onechat-fab.png  sample-fab.png  gate-fab.png
 └── yominunreal-plugins/
 ```
@@ -361,7 +363,7 @@ interior against every candidate capture in its folder — and then checked by
 eye, because the correlation is easy to fool: a high-contrast content browser
 correlates well with almost any dark screenshot.
 
-**One alt carries the family headline.** The four DSL plugins all open with
+**One alt carries the family headline.** The five DSL plugins all open with
 "One chat to rule them all" over their own screenshot, so the White Box cover
 takes a gallery image with the same lockup (`llm-white-box/onechat-fab.png`) —
 that is how a single product reads as part of the family instead of a separate

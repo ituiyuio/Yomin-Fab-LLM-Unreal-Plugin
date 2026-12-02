@@ -427,6 +427,89 @@
       ]
     },
     {
+      "slug": "llm-vfx",
+      "source": "raw/llmvfx/Screenshot_20261202231623.png",
+      "shot": {
+        "zoom": 1.0,
+        "focusX": 0.5,
+        "focusY": 0.4
+      },
+      "palette": {
+        "frameTop": "#A85F32",
+        "frameBottom": "#244D59",
+        "titleFill": "#D98B4A",
+        "titleStroke": "#7CB6C5"
+      },
+      "lines": [
+        "One chat",
+        "to rule them all"
+      ],
+      "style": {
+        "kicker": "LLM VFX",
+        "kickerStyle": "rule",
+        "kickerColor": "#E8F6F8",
+        "kickerRule": "#4B9FB4",
+        "titleColor": "#FFFFFF",
+        "subColor": "#8FC6D2",
+        "heroLine": 0,
+        "heroScale": 1.0,
+        "subScale": 0.6,
+        "baseMix": 0.22,
+        "grain": 0.0,
+        "ao": 0.28,
+        "acid": 0.08,
+        "laser": 0.3,
+        "prism": 0.25,
+        "gloss": 0.72,
+        "glint": 0.8,
+        "sparkle": 0.75,
+        "beam": 0.22,
+        "chipColor": "#8FC6D2",
+        "chipBorder": "#4B9FB480",
+        "chipBg": "rgba(8, 24, 29, 0.72)",
+        "lineStyles": [
+          {
+            "color": "#FFFFFF",
+            "acidScale": 4.0
+          },
+          {
+            "color": "#8FC6D2"
+          }
+        ]
+      },
+      "chips": [
+        "UE 5.5 → 5.8"
+      ],
+      "alt": [
+        {
+          "name": "gui",
+          "lines": [
+            "User-friendly",
+            "GUI"
+          ],
+          "source": "raw/llmvfx/studio-panel.png",
+          "shot": {
+            "zoom": 1.0,
+            "focusX": 0.5,
+            "focusY": 0.4
+          }
+        },
+        {
+          "name": "niagara",
+          "lines": [
+            "Real Niagara",
+            "from JSON"
+          ],
+          "source": "raw/llmvfx/rich-capability.png",
+          "shot": {
+            "zoom": 2.0,
+            "focusX": 0.5,
+            "focusY": 0.5
+          }
+        }
+      ]
+    },
+    {
       "slug": "llm-easy-shell",
       "source": "raw/llmeasyshells/Screenshot_20261027134203.png",
       "shot": {
